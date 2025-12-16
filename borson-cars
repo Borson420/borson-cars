@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Borson Cars – Serwis Samochodowy</title>
+  <meta name="description" content="Borson Cars – profesjonalny serwis samochodowy. Mechanika, diagnostyka, naprawy bieżące. Szybko, uczciwie i solidnie." />
+  <meta name="keywords" content="Borson Cars, serwis samochodowy, mechanik, naprawa samochodów" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; color: #333; }
+    header { background: #111; color: #fff; padding: 40px 20px; text-align: center; }
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    h1, h2 { color: #222; }
+    .services li { margin-bottom: 10px; }
+    footer { background: #111; color: #fff; text-align: center; padding: 20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Borson Cars</h1>
+  <p>Profesjonalny serwis samochodowy</p>
+</header>
+
+<section>
+  <h2>O nas</h2>
+  <p>Borson Cars to nowoczesny serwis samochodowy oferujący kompleksową obsługę pojazdów osobowych i dostawczych. Stawiamy na jakość, uczciwość i szybkie terminy realizacji.</p>
+</section>
+
+<section>
+  <h2>Nasze usługi</h2>
+  <ul class="services">
+    <li>Diagnostyka komputerowa</li>
+    <li>Naprawy mechaniczne</li>
+    <li>Wymiana oleju i filtrów</li>
+    <li>Układ hamulcowy</li>
+    <li>Zawieszenie</li>
+    <li>Serwis klimatyzacji</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Kontakt</h2>
+  <p><strong>Telefon:</strong> 000 000 000</p>
+  <p><strong>Email:</strong> kontakt@borsoncars.pl</p>
+  <p><strong>Lokalizacja:</strong> Polska</p>
+</section>
+
+<footer>
+  <p>© 2025 Borson Cars – Serwis Samochodowy</p>
+</footer>
+
+</body>
+</html>
